@@ -12,7 +12,7 @@ class MyWidget extends StatefulWidget {
 }
 
 class _MyWidgetState extends State<MyWidget> {
-  int compteur = 0;
+  int compteur = 0; // variable du compteur
 
   @override
   Widget build(BuildContext context) {
@@ -44,3 +44,4 @@ class _MyWidgetState extends State<MyWidget> {
     );
   }
 }
+
